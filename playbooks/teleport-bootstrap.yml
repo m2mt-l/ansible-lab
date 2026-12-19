@@ -1,0 +1,27 @@
+---
+- name: Configure Teleport TLS certificate
+  hosts: teleport_new_nodes
+  become: true
+  gather_facts: false
+
+  tasks:
+      - name: Install Teleport CA certificate
+        ansible.builtin.copy:
+            src: ../files/teleport-ca.crt
+            dest: /usr/local/share/ca-certificates/teleport.crt
+            owner: root
+            group: root
+            mode: "0644"
+        register: teleport_ca
+
+      - name: Update CA certificates
+        ansible.builtin.command:
+            cmd: update-ca-certificates
+        when: teleport_ca.changed
+
+      - name: Verify Teleport HTTPS connection
+        ansible.builtin.uri:
+            url: https://teleport.ta28.home/webapi/ping
+            method: GET
+            status_code: 200
+            validate_certs: true
