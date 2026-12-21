@@ -1,0 +1,29 @@
+{
+    "all": {
+        "children": {
+            "teleport_linux": {
+                "hosts": {
+                    "9d507402-c67b-4ac6-80a1-1d8f904cd78d": {
+                        "ansible_host": "9d507402-c67b-4ac6-80a1-1d8f904cd78d.teleport.ta28.home"
+                    },
+                    "cd260377-3c64-41d8-9a1d-76eafab6811f": {
+                        "ansible_host": "cd260377-3c64-41d8-9a1d-76eafab6811f.teleport.ta28.home"
+                    },
+                    "e4ae2c37-ee1d-4df8-8c3e-425b88e89271": {
+                        "ansible_host": "e4ae2c37-ee1d-4df8-8c3e-425b88e89271.teleport.ta28.home"
+                    },
+                    "f0178fcd-7e37-4123-b9bb-0ee934ac3df3": {
+                        "ansible_host": "f0178fcd-7e37-4123-b9bb-0ee934ac3df3.teleport.ta28.home"
+                    },
+                    "fc76b8e2-8787-4cfe-964d-2a03248b7f91": {
+                        "ansible_host": "fc76b8e2-8787-4cfe-964d-2a03248b7f91.teleport.ta28.home"
+                    }
+                },
+                "vars": {
+                    "ansible_user": "ubuntu",
+                    "ansible_ssh_common_args": "-F /runner/.ssh/teleport.cfg"
+                }
+            }
+        }
+    }
+}
