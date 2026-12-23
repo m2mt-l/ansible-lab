@@ -3,23 +3,23 @@
     "children": {
       "teleport_linux": {
         "hosts": {
-          "42ae41f7-e43f-4b45-ab90-cb42d47b76bc": {
-            "ansible_host": "42ae41f7-e43f-4b45-ab90-cb42d47b76bc.teleport.ta28.home"
+          "docker02": {
+            "ansible_host": "docker02.teleport.ta28.home"
           },
-          "9d507402-c67b-4ac6-80a1-1d8f904cd78d": {
-            "ansible_host": "9d507402-c67b-4ac6-80a1-1d8f904cd78d.teleport.ta28.home"
+          "navidrome": {
+            "ansible_host": "navidrome.teleport.ta28.home"
           },
-          "cd260377-3c64-41d8-9a1d-76eafab6811f": {
-            "ansible_host": "cd260377-3c64-41d8-9a1d-76eafab6811f.teleport.ta28.home"
+          "zabbix": {
+            "ansible_host": "zabbix.teleport.ta28.home"
           },
-          "e4ae2c37-ee1d-4df8-8c3e-425b88e89271": {
-            "ansible_host": "e4ae2c37-ee1d-4df8-8c3e-425b88e89271.teleport.ta28.home"
+          "cloudflare": {
+            "ansible_host": "cloudflare.teleport.ta28.home"
           },
-          "f0178fcd-7e37-4123-b9bb-0ee934ac3df3": {
-            "ansible_host": "f0178fcd-7e37-4123-b9bb-0ee934ac3df3.teleport.ta28.home"
+          "teleport": {
+            "ansible_host": "teleport.teleport.ta28.home"
           },
-          "fc76b8e2-8787-4cfe-964d-2a03248b7f91": {
-            "ansible_host": "fc76b8e2-8787-4cfe-964d-2a03248b7f91.teleport.ta28.home"
+          "phpipam": {
+            "ansible_host": "phpipam.teleport.ta28.home"
           }
         },
         "vars": {
