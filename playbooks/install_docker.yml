@@ -7,7 +7,7 @@
 
   vars:
       docker_users:
-          - "{{ ansible_user }}"
+          - ubuntu
 
   tasks:
       - name: Install prerequisite packages
