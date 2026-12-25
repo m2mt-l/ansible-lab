@@ -17,14 +17,11 @@
           },
           "teleport": {
             "ansible_host": "teleport.teleport.ta28.home"
-          },
-          "phpipam": {
-            "ansible_host": "phpipam.teleport.ta28.home"
           }
         },
         "vars": {
           "ansible_user": "ubuntu",
-          "ansible_ssh_common_args": "-F /runner/.ssh/teleport.cfg"
+          "ansible_ssh_common_args": "-F /opt/awx-machine-id/ssh_config"
         }
       }
     }
