@@ -3,9 +3,6 @@
     "children": {
       "teleport_linux": {
         "hosts": {
-          "docker02": {
-            "ansible_host": "docker02.teleport.ta28.home"
-          },
           "navidrome": {
             "ansible_host": "navidrome.teleport.ta28.home"
           },
@@ -24,7 +21,7 @@
         },
         "vars": {
           "ansible_user": "ubuntu",
-          "ansible_ssh_common_args": "-F /runner/.ssh/teleport.cfg"
+          "ansible_ssh_common_args": "-F /opt/awx-machine-id/ssh_config"
         }
       }
     }
